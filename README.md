@@ -2,7 +2,7 @@
 
 46 casas de apuestas y casinos online autorizados por el Mincetur en Perú, valorados por jugadores. Sin afiliación ni puestos pagados. Solo mayores de 18 años.
 
-**[Página web](https://rankup-webdev.github.io/gamblingballot-pe/)** · **[Abrir la app](https://gamblingballot-pe.pages.dev/)** · [Ministerio de Comercio Exterior y Turismo (MINCETUR)](https://apuestasdeportivas.mincetur.gob.pe/Titulares_autorizacion.html)
+**[Página web](https://rankup-webdev.github.io/gamblingballot-pe/)** · **[Abrir la app](https://gamblingballot-pe.pages.dev/)** · **[Telegram: @GamblingBallotBot](https://t.me/GamblingBallotBot?startapp)** · [Ministerio de Comercio Exterior y Turismo (MINCETUR)](https://apuestasdeportivas.mincetur.gob.pe/Titulares_autorizacion.html)
 
 > El juego es ocio de pago y a la larga gana el operador. Fija antes un límite, no intentes recuperar pérdidas y no pidas dinero para jugar. Solo mayores de 18 años. Si el juego deja de ser divertido, hay ayuda gratuita y confidencial: [Línea 113 Salud, opción 5 (Minsa)](https://www.gob.pe/555-recibir-informacion-y-orientacion-en-salud) (113)
 
