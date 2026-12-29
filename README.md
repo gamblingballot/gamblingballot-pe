@@ -30,6 +30,12 @@ La Línea 113 del Ministerio de Salud, opción 5, ofrece orientación psicológi
 
 También puedes inscribirte en el registro de personas prohibidas de acceder a salas de juego del Mincetur. Según la ley, quien está inscrito tampoco puede usar las plataformas de juegos a distancia.
 
+## 46 marcas con licencia en el registro
+
+1xBet · 9R · Aciértala · Apuesta Total · Apuesto · Bestamerica · Bet12 · bet365 · Bet4 · Betano · Betara · Betcris · Betgol · Betkeko · Betmaster · Betsafe · Betsson · BetWarrior · Betzar · Bitelbet · Caliente · Casino Atlantic City · Coolbet · Doradobet · Fixplay · Ganaexpress · Inkabet · JOKERBET · Juega en Línea · La Fija · Livesport · Masterbets365 · Megapuesta · Meridianbet · Montanabet Apuestas · Olimpo.bet · Palms Bet · Pentagol · PlayUZU · RETAbet · Rushbet · Somos Casino · Stake · Te Apuesto · Tinbet · Tío Rico
+
+Fuente: Ministerio de Comercio Exterior y Turismo (MINCETUR), consultada el 27 de diciembre de 2026. El orden es alfabético y estar en la lista no es una recomendación.
+
 ## Cómo funciona la valoración de los jugadores
 
 La app reparte las marcas como una baraja y hace una sola pregunta sobre cada una: ¿la recomendarías? Desliza a la derecha para decir que sí, a la izquierda para decir que no y hacia abajo si nunca has jugado ahí. Las marcas que no conoces no cuentan, así que nadie tiene que adivinar. La página web muestra los diez primeros puestos en este momento, leídos directamente de la app.
